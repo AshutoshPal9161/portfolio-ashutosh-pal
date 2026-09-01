@@ -10,7 +10,9 @@ import SkillsSection1 from './Components/Skills/SkillsSection1'
 
 const App = () => {
   return (
-    <div style={{backgroundColor:'#e6e1e1'}}>
+    <div style={{
+      backgroundColor:'#e6e1e1'
+    }}>
       <Header1 />
       <Herocontainer1 />
       <QuickSection1 />
