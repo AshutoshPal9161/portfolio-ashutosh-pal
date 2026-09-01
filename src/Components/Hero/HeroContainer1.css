@@ -1,0 +1,134 @@
+.parent-container {
+    width: 100%;
+    height: 100%;
+    /* height: 75vh; */
+    background: linear-gradient(
+  135deg,
+  #d72863 0%,
+  #ec4899 50%,
+  #7c3aed 100%
+);
+    display: flex;
+    justify-content: space-between;
+    padding: 3rem;
+}
+
+
+/* childheroleft css */
+
+.child-container {
+    max-width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: transparent;
+    padding: 2rem;
+    margin-top: -1px;
+}
+
+.desciption-box {
+    font-family: sans-serif;
+    font-size: 16px;
+    padding-left: 2rem;
+}
+
+.name-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    margin-bottom: 5px;
+}
+
+.name-box span {
+    color: orchid;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.fullstack {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.aboutdescription {
+    color: #fff;
+    font-size: 17.8px;
+    padding-right: 30px;
+    margin-bottom: 30px;
+    font-family: sans-serif;
+}
+
+.btn-box {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: start;
+    padding: 2rem;
+
+}
+
+.btn-box button {
+    padding: 1rem;
+   background: #22C55E;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    /* box-shadow: 0 0 2px black; */
+    transition: 0.3s;
+    box-shadow: 0 0 2px white;
+}
+
+.btn-box .download{
+    background-color: #2563EB;
+}
+
+.btn-box button:hover {
+    transform: translateY(-5px);
+}
+
+/* leftchailder end */
+
+
+/* right child */
+
+.rightchild-container{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* border: 1px solid black; */
+    align-items: center;
+    justify-content: center;
+}
+
+.rightchild-container .img-box{
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+    /* box-shadow: 0 0 2px black; */
+    background-color: transparent;
+    /* padding-right: -20px; */
+}
+
+
+@media (max-width:768px) {
+    .parent-container{
+        flex-direction: column;
+    }
+    .child-container{
+        max-width: 100%;
+        padding: 1rem;
+    }
+
+    .rightchild-container{
+        width: 100%;
+        height: 100%;
+    }
+
+}
