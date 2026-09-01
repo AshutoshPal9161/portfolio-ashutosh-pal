@@ -1,6 +1,6 @@
-import './Abouts.css'
+import './Footer.css'
 
-const Abouts = () => {
+const Footer = () => {
     return (
         <>
             <div className='Abouts-container'>
@@ -78,4 +78,4 @@ const Abouts = () => {
     )
 }
 
-export default Abouts
+export default Footer

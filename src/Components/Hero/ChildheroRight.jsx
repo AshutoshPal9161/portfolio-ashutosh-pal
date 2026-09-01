@@ -1,5 +1,5 @@
 import './HeroContainer1.css'
-
+import profileImage from "../../assets/profileimage.png";
 
 
 
@@ -7,7 +7,7 @@ const ChildheroRight = () => {
   return (
     <div className='rightchild-container'>
               <div className="img-box">
-                <img src="https://www.shutterstock.com/shutterstock/videos/3628140651/thumb/8.jpg?ip=x480" alt="" />
+                <img src={profileImage} alt="Profile" />
               </div>
     </div>
   )

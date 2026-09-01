@@ -1,4 +1,4 @@
-import Abouts from './Components/About/Abouts'
+import Footer from './Components/Footer/Footer'
 import LetsConnect from './Components/Connects/LetsConnect'
 import Educations from './Components/Education/Educations'
 import Header1 from './Components/Header1'
@@ -18,7 +18,7 @@ const App = () => {
       <ProjectsSection />
       <Educations />
       <LetsConnect />
-      <Abouts />
+      <Footer />
     </div>
   )
 }

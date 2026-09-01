@@ -10,6 +10,7 @@ a{
 }
 
 
+
 /* end common */
 
 
@@ -57,6 +58,11 @@ a{
     font-weight: bold;
 }
 
+.ap:hover{
+    box-shadow: 0px 0px 10px 2px #fff;
+    transition: 0.7s;
+}
+
 
 .apcontent{
     line-height: 1.3rem;
@@ -69,6 +75,12 @@ a{
 
 .apcontent p{
     margin-top: 0.5rem;
+}
+
+.apcontent p:hover, .apcontent span:hover{
+    /* color: blue; */
+    transition: 0.5s;
+    text-shadow: 0px 0px 10px #fff;
 }
 
 .description{
@@ -135,6 +147,16 @@ a{
     width: 80%;
     height: 80%;
     background-size: cover;
+}
+
+.linksection div a:hover{
+    color: blue;
+    transition: 0.5s;
+}
+
+.logo:hover{
+    box-shadow: 0px 0px 10px 2px #fff;
+    transition: 0.5s;
 }
 
 
