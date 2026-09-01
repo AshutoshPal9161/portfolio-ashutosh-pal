@@ -7,7 +7,6 @@
 .details,
 .certificate,
 .certificate-section {
-
     display: flex;
 }
 
@@ -133,8 +132,13 @@
     }
 
     .certificate-section {
-        width: 50%;
-        max-width: 50%;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .certificate{
+        flex-direction: column;
+        width: 100%;
     }
 
 

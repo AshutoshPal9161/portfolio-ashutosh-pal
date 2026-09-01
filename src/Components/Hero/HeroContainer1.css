@@ -6,7 +6,7 @@
         135deg,
         #667eea,
         #764ba2,
-        #ed6dcf,
+        #0f836ff6,
         #2193b0
     );
     display: flex;
@@ -36,6 +36,7 @@
 /* childheroleft css */
 
 .child-container {
+    width: 50%;
     max-width: 50%;
     display: flex;
     justify-content: center;
@@ -121,6 +122,7 @@
 
 .rightchild-container{
     width: 50%;
+    max-width: 50%;
     height: 100%;
     display: flex;
     /* border: 1px solid black; */
@@ -161,13 +163,15 @@
         flex-direction: column;
     }
     .child-container{
+        width: 100%;
         max-width: 100%;
-        padding: 1rem;
+        height: 100%;
     }
 
     .rightchild-container{
         width: 100%;
         height: 100%;
+        max-width: 100%;
     }
 
 }

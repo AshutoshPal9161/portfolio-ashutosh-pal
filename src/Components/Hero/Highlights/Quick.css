@@ -18,11 +18,13 @@
     max-width: 230px;
     min-height: 150px;
     /* border: 1px solid black; */
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr;
     align-items: center;
     justify-content: center;
     border-radius: 10px;
     box-shadow: 0 0 5px black;
+    background-color: #fff;
 }
 
 .card {
@@ -55,4 +57,23 @@
     overflow: hidden;
     border-radius: 50%;
 
+}
+
+@media screen and (max-width: 768px) {
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cards {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 100%;
+    }
 }
