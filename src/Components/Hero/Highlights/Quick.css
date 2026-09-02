@@ -5,8 +5,8 @@
     /* border: 1px solid black; */
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 2rem;
+    justify-content: center;
+    padding: 1rem;
     flex-wrap: wrap;
     gap: 10px;
 }
@@ -19,11 +19,11 @@
     min-height: 150px;
     /* border: 1px solid black; */
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     align-items: center;
     justify-content: center;
     border-radius: 10px;
-    box-shadow: 0 0 5px black;
+    box-shadow: 0 0 2px black;
     background-color: #fff;
 }
 
@@ -56,6 +56,13 @@
     height: 60%;
     overflow: hidden;
     border-radius: 50%;
+
+}
+
+.cards:hover {
+    transform: translateY(-10px);
+    transition: all 0.5s ease-in-out;
+    box-shadow: 0 0 5px black;
 
 }
 
