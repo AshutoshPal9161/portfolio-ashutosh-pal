@@ -44,8 +44,8 @@ const CerticateColumn = () => {
                 </div>
 
                 <div className="certificate">
-                    {certificate.map((item) => (
-                        <div className="certificate-section" key={item.id}>
+                    {certificate.map((item, index) => (
+                        <div className="certificate-section" key={index}>
                             <img src={item.Image} alt={item.title} />
                             <span>{item.title}</span>
                         </div>

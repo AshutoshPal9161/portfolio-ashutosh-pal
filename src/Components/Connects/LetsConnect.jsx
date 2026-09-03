@@ -6,7 +6,7 @@ import './LetsConnects.css'
 const LetsConnect = () => {
     return (
         <>
-            <div className='connect-contanier'>
+            <div className='connect-contanier' id='contact'>
                 <h2>LetsConnect</h2>
                 <div className="connects">
                     <ConnectDetails />

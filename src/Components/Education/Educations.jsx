@@ -6,7 +6,7 @@ const Educations = () => {
     return (
         <>
 
-            <div className='education-container'>
+            <div className='education-container' id='education'>
                 <EducateColumn />
                 <CerticateColumn />
             </div>

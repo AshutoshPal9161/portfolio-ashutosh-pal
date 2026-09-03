@@ -41,16 +41,27 @@ const Footer = () => {
                         <h3>Follow Me</h3>
                         <div className="socialbox">
                            <div className="logo">
-                            <img src="https://images.seeklogo.com/logo-png/27/2/github-logo-png_seeklogo-273183.png" alt="gitlogo" />
+                            <a href="https://github.com/AshutoshPal9161" target='_blank'><img src="https://images.seeklogo.com/logo-png/27/2/github-logo-png_seeklogo-273183.png" alt="gitlogo" />
+                              </a>  
                             </div> 
+                          
+
                            <div className="logo">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLflOqMt3HmqGlBbOLgB8jhSpf6RVP16debd5oF1xZUngA3qPE5Z5lHlk&s=10" alt="linkdinlogo" />
+                            <a href="https://www.linkedin.com/in/ashutoshpal-cs360/" target='_blank'>
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLflOqMt3HmqGlBbOLgB8jhSpf6RVP16debd5oF1xZUngA3qPE5Z5lHlk&s=10" alt="linkdinlogo" />
+                            </a>
                             </div> 
+
                            <div className="logo">
-                            <img src="https://static.vecteezy.com/system/resources/thumbnails/050/027/019/small/simple-envelope-icon-cutouts-png.png" alt="emaillogo" />
+                            <a href="mailto:palashutosh6125@gmail.com" target='_blank'>
+                                <img src="https://static.vecteezy.com/system/resources/thumbnails/050/027/019/small/simple-envelope-icon-cutouts-png.png" alt="emaillogo" />
+                            </a>
                             </div> 
+
                            <div className="logo">
-                            <img src="https://p1.hiclipart.com/preview/82/1019/674/circle-background-arrow-telegram-logo-instant-messaging-blue-turquoise-azure-electric-blue-png-clipart.jpg" alt="telegramlogo" />
+                            <a href="" target='_blank'>
+                                <img src="https://p1.hiclipart.com/preview/82/1019/674/circle-background-arrow-telegram-logo-instant-messaging-blue-turquoise-azure-electric-blue-png-clipart.jpg" alt="telegramlogo" />
+                            </a>
                             </div> 
                         </div>
                     </div>

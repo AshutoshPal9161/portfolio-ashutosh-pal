@@ -13,8 +13,8 @@ const Skillgroup = (props) => {
                 <div className="skillname">
                     <ul>
                         {props.skills.map((skill, index) => (
-                           <a href={props.skillLinks[index]} target="_blank" rel="noopener noreferrer">
-                                <li key={index}>{skill}</li>
+                           <a href={props.skillLinks[index]} key={index} target="_blank" rel="noopener noreferrer">
+                                <li>{skill}</li>
                             </a>
                         ))}
 

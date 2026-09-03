@@ -1,8 +1,20 @@
 import React from 'react'
 import './HeroContainer1.css'
+import resume from './resume/ASHUTOSH Python Full Stack .pdf'
 
+export function download() {
+                    const link = document.createElement("a");
+
+                    link.href = resume;
+                    link.download = "Ashutosh Pal-Resume.pdf";
+
+                    link.click();
+                    alert("Download started! Please check your downloads folder.");
+                }
 
 const ChildheroLeft = () => {
+
+
     return (
         <div className='child-container'>
             <div className='desciption-box'>
@@ -14,8 +26,8 @@ const ChildheroLeft = () => {
                 </p>
             </div>
             <div className="btn-box">
-                <button className='download'>Download Resume</button>
-                <button>Contact Me</button>
+                <button className='download' onClick={download}>Download Resume</button>
+                <button><a href="#contact">Contact Me</a></button>
             </div>
         </div>
     )

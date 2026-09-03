@@ -53,7 +53,7 @@ const SkillsSection1 = () => {
 
   return (
     <>
-    <div className="skil-section">
+    <div className="skil-section" id='skill'>
           <h2>My Skills</h2>
         <div className="skill-group">
 

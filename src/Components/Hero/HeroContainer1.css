@@ -98,13 +98,17 @@
     padding: 1rem;
    background: #22C55E;
     border: none;
-    color: #fff;
     font-weight: bold;
     font-size: 1.1rem;
     border-radius: 10px;
     /* box-shadow: 0 0 2px black; */
     transition: 0.3s;
     box-shadow: 0 0 2px white;
+}
+
+.btn-box button a , .btn-box button{
+    color: #fff;
+    cursor: pointer;
 }
 
 .btn-box .download{
