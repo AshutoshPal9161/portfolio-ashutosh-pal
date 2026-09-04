@@ -2,13 +2,11 @@
     width: 100%;
     height: 100%;
     /* height: 75vh; */
-    background: linear-gradient(
-        135deg,
-        #667eea,
-        #764ba2,
-        #0f836ff6,
-        #2193b0
-    );
+    background: linear-gradient(135deg,
+            #667eea,
+            #764ba2,
+            #0f836ff6,
+            #2193b0);
     display: flex;
     justify-content: space-between;
     padding: 3rem;
@@ -96,7 +94,7 @@
 
 .btn-box button {
     padding: 1rem;
-   background: #22C55E;
+    background: #22C55E;
     border: none;
     font-weight: bold;
     font-size: 1.1rem;
@@ -106,12 +104,13 @@
     box-shadow: 0 0 2px white;
 }
 
-.btn-box button a , .btn-box button{
+.btn-box button a,
+.btn-box button {
     color: #fff;
     cursor: pointer;
 }
 
-.btn-box .download{
+.btn-box .download {
     background-color: #2563EB;
 }
 
@@ -124,7 +123,7 @@
 
 /* right child */
 
-.rightchild-container{
+.rightchild-container {
     width: 50%;
     max-width: 50%;
     height: 100%;
@@ -134,14 +133,14 @@
     justify-content: center;
 }
 
-.rightchild-container .img-box{
+.rightchild-container .img-box {
     width: 400px;
     height: 400px;
     border-radius: 50%;
     box-shadow: 0 0 10px 2px #fff;
     background-color: transparent;
     /* padding-right: -20px; */
-     /* Animation */
+    /* Animation */
     animation: floating 3s ease-in-out infinite;
 }
 
@@ -163,19 +162,31 @@
 
 
 @media (max-width:768px) {
-    .parent-container{
-        flex-direction: column;
-    }
-    .child-container{
-        width: 100%;
-        max-width: 100%;
-        height: 100%;
+    .parent-container {
+        flex-direction: column-reverse;
+        padding: 2rem 0.1rem;
     }
 
-    .rightchild-container{
+    .child-container {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        padding: 1rem 0.1rem;
+    }
+
+    .rightchild-container {
         width: 100%;
         height: 100%;
         max-width: 100%;
+    }
+
+    .btn-box button {
+        padding: 0.5rem;
+    }
+
+    .rightchild-container .img-box {
+        width: 300px;
+        height: 300px;
     }
 
 }
