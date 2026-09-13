@@ -55,7 +55,7 @@ const ProjectsSection = () => {
         "A simple and responsive note-taking application that allows users to create, edit, delete, and manage their notes efficiently.",
       icon: noteapp,
       skills: ["HTML", "CSS", "JavaScript", "Local Storage"],
-      livelink: "https://your-live-link.com",
+      livelink: "https://noteapp-e35.netlify.app/",
       gitlink: "https://github.com/AshutoshPal9161/NoteApp-with-Reactjs.git"
     },
     {
