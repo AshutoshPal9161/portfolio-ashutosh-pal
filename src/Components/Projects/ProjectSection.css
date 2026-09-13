@@ -23,7 +23,7 @@
 .project-section {
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 20px;
   align-items: center;
   justify-content: center;
@@ -60,7 +60,7 @@
   flex-direction: column;
 }
 
-.project img {
+.project .livelink img {
   width: 100%;
   height: 220px;
   object-fit: cover;

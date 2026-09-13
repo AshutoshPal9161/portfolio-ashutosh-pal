@@ -6,7 +6,9 @@ const Projectgroup = (props) => {
   return (
     <>
         <div className='project'>
-          <img src={props.icon} alt="project image" />
+          <a href="" className='livelink'>
+            <img src={props.icon} alt="project image" />
+          </a>
 
           <div className="description">
             <span>{props.title}</span>
