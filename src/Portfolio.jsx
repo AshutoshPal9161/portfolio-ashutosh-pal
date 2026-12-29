@@ -20,7 +20,7 @@ import {
   FiX,
 } from 'react-icons/fi'
 import profileImage from './assets/profileimage.png'
-import resumePdf from './Components/Resume/_Ashutosh_Pal__Resume06.pdf'
+import resumePdf from './components/Resume/_Ashutosh_Pal__Resume06.pdf'
 import './Portfolio.css'
 
 const storeImage = '/images/image_2.png'
